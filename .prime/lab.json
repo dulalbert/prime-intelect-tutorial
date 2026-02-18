@@ -1,0 +1,11 @@
+{
+  "choices": {
+    "agents": [
+      "opencode",
+      "codex"
+    ],
+    "primary_agent": "opencode",
+    "use_multiple_agents": true
+  },
+  "setup_source": "prime lab setup"
+}
